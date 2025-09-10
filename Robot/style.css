@@ -1,0 +1,176 @@
+.main{
+    border: 2px solid black;
+    height: 600px;
+    width: 600px;
+    position: relative;
+    padding: 25px 25px;
+    margin: auto;
+}
+.head{
+    width: 160px;
+    height: 100px;
+    background-color: rgb(83, 200, 233);
+    border-radius: 90px 90px 0 0;
+    position: relative;
+    margin:auto;
+    /* animation: face 2s infinite; */
+}
+.main:hover .head{
+    animation: face 2s infinite;
+}
+.left-eye{
+    width: 20px;
+    height: 20px;
+    background-color:white;
+    border-radius:50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: absolute;
+    top: 60px;
+    left: 40px;
+    /* animation: eyemove 2s infinite; */
+}
+.main:hover .left-eye{
+    animation: eyemove 2s infinite;
+}
+.right-eye{
+    width: 20px;
+    height: 20px;
+    background-color:white;
+    border-radius:50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: absolute;
+    top: 60px;
+    right: 40px;
+    /* animation: eyemove 2s infinite; */
+}
+.main:hover .right-eye{
+    animation: eyemove 2s infinite;
+}
+.body{
+    padding: 15px 15px;
+}
+.stomach{
+    width: 160px;
+    height: 160px;
+    background-color: rgb(83, 200, 233);
+    margin: auto;
+    border-radius: 45px;
+    /* animation: stomachrotate 2s infinite ; */
+}
+.main:hover .stomach{
+    animation: stomachrotate 2s infinite ;
+}
+.left-hand{
+    width: 25px;
+    height: 125px;
+    background-color: rgb(83, 200, 233);
+    position: absolute;
+    top: 140px;
+    left: 210px;
+    border-radius: 15px;
+    /* animation: hand1 2s infinite linear; */
+}
+.main:hover .left-hand{
+    animation: hand1 2s infinite linear;
+}
+.right-hand{
+    width: 25px;
+    height: 125px;
+    background-color: rgb(83, 200, 233);
+    position: absolute;
+    top: 140px;
+    right: 210px;
+    border-radius: 15px;
+    /* animation: hand2 2s infinite linear; */
+}
+.main:hover .right-hand{
+    animation: hand2 2s infinite linear;
+}
+.right-leg{
+    width: 25px;
+    height:100px;
+    background-color: rgb(83, 200, 233);;
+    position: relative;
+    border-radius: 15px;
+    top: -25px;
+    left: 250px;
+    /* animation: leg1 2s infinite; */
+    /* border: 2px solid black; */
+}
+.main:hover .right-leg{
+    animation: leg1 2s infinite;
+}
+.left-leg{
+    width: 25px;
+    height:100px;
+    border-radius: 15px;
+    background-color: rgb(83, 200, 233);;
+    position: absolute;
+    top:290px;
+    right: 270px;
+    /* animation: leg2 2s infinite; */
+    /* border: 2px solid black; */
+}
+.main:hover .left-leg{
+    animation:leg2 2s infinite;
+}
+@keyframes hand1 {
+    from{
+        transform: rotate(0deg);
+    }
+    to{
+        transform: rotate(60deg);
+    }
+}
+@keyframes hand2 {
+    from{
+        transform: rotate(0deg);
+    }
+    to{
+        transform: rotate(-60deg);
+    }
+}
+@keyframes face {
+    0%,100%{
+        transform: scale(1);
+    }
+    50%{
+        transform: scale(1.1);
+    }
+}
+@keyframes eyemove{
+    from{
+        transform:translateX(0);
+    }
+    to{
+        transform: translateX(-10px);
+    }
+}
+@keyframes stomachrotate {
+    from{
+        transform: rotate(0deg);
+    }
+    to{
+        transform: rotate(360deg);
+    }
+}
+@keyframes leg1{
+    from{
+        transform: rotate(0deg);
+    }
+    to{
+        transform: rotate(45deg);
+    }
+}
+@keyframes leg2 {
+    from{
+        transform: rotate(0deg);
+    }
+    to{
+        transform: rotate(-45deg);
+    }
+}
